@@ -1,0 +1,1 @@
+My LSP settings is followed by [youtube video](https://www.youtube.com/watch?v=NL8D8EkphUw) . But I don't understand what these configuration files are doing. 
